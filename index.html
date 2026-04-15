@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tetris HTML Editor</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background: #1a1a2e;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            display: grid;
+            grid-template-columns: repeat(4, 80px);
+            gap: 4px;
+            background: #16213e;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
+        }
+        
+        .block {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #00d4ff 0%, #0099cc 100%);
+            border: 2px solid #00ffff;
+            border-radius: 4px;
+            box-shadow: inset 0 0 10px rgba(0, 255, 255, 0.5);
+        }
+        
+        .text-block {
+            grid-column: span 4;
+            background: linear-gradient(135deg, #ff006e 0%, #cc0052 100%);
+            border: 2px solid #ff0066;
+            border-radius: 4px;
+            padding: 15px;
+            color: white;
+            box-shadow: inset 0 0 10px rgba(255, 0, 102, 0.5);
+        }
+        
+        .text-block textarea {
+            width: 100%;
+            height: 120px;
+            background: #0f3460;
+            color: #00ffff;
+            border: 2px solid #00ffff;
+            border-radius: 4px;
+            padding: 10px;
+            font-family: 'Courier New', monospace;
+            resize: none;
+            font-size: 14px;
+        }
+        
+        .text-block textarea:focus {
+            outline: none;
+            box-shadow: 0 0 15px rgba(0, 255, 255, 0.7);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="block"></div>
+        <div class="block"></div>
+        <div class="block"></div>
+        <div class="block"></div>
+        
+        <div class="text-block">
+            <textarea placeholder="Edita tu texto aquí..."></textarea>
+        </div>
+        
+        <div class="block"></div>
+        <div class="block"></div>
+        <div class="block"></div>
+        <div class="block"></div>
+    </div>
+</body>
+</html>
